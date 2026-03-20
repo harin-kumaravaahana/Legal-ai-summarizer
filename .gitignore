@@ -1,0 +1,25 @@
+# Ignore specific files
+secret.txt
+config.yml
+
+# Ignore entire directories
+node_modules/
+dist/
+build/
+__pycache__/
+
+# Use wildcards
+*.log
+*.tmp
+*.swp
+
+# Ignore files with exceptions
+*.js          # Ignore all .js files
+!main.js      # But track main.js
+
+# Ignore files in any directory
+**/temp/
+**/.DS_Store
+
+# Ignore files with specific prefixes
+.env*

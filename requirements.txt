@@ -1,0 +1,39 @@
+# Core dependencies
+fastapi
+uvicorn
+streamlit
+python-dotenv
+
+# LangChain and AI
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-text-splitters
+
+# Vector Store and Embeddings
+faiss-cpu
+sentence-transformers
+
+# Document Processing
+PyPDF2
+pypdf
+reportlab
+
+# HTTP and API
+requests
+httpx
+
+# Translation
+deep-translator
+
+# Data Processing
+pydantic
+numpy
+pandas
+
+# File Handling
+pillow
+
+# Utilities
+python-multipart
